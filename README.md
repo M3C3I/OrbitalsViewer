@@ -47,9 +47,7 @@ pip install numpy scipy matplotlib scikit-image
 
 Clone the repo and run:
 
-    python3 orbital_viewer.py
-
-(Replace `orbital_viewer.py` with the actual filename if different.)
+    python3 orbitals3D.py
 
 A Tkinter window should open.
 
